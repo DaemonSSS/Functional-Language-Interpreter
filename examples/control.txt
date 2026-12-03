@@ -1,4 +1,3 @@
-//сумма 1 + 2 + 3, break оставляет счётчик на четырёх
 (prog (i total)
   (setq i 1)
   (setq total 0)

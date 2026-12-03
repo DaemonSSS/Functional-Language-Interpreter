@@ -1,3 +1,2 @@
-//quote сохраняет код как данные, cons собирает вызов, eval выполняет его
 (setq code (cons 'plus '(20 22)))
 (eval code)
